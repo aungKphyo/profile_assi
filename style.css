@@ -3,7 +3,7 @@
 *{
     margin: 0;
     padding: 0;
-   font-family: "Montserrat", sans-serif;
+    font-family: "Montserrat", sans-serif;
 
 }
 /* nav section start */
@@ -44,6 +44,9 @@
 }
 .logo h1{
     font-family: "Montserrat", sans-serif;
+}
+.logo h1:hover{
+    color: greenyellow;
 }
 /* nav section end */
 
@@ -119,6 +122,15 @@
     padding: 30px 70px;
     text-align: center;
 }
+.nav2 h4{
+    transition: 0.4s;
+}
+.nav2 h4:hover{
+    color: white;
+    /* text-shadow: 2px 2px 20px gray; */
+    text-shadow: 5px 8px 3px rgba(0,0,0,1);
+    transform: scale(1.1)
+}
 /* nav2 section end */
 
 /* service section start */
@@ -136,7 +148,9 @@
 .dev a{
     color: white;
 }
-
+.dev a:hover{
+    color: greenyellow;
+}
 .bottom{
     display: grid;
     grid-template-columns: auto auto auto;
@@ -239,3 +253,42 @@
     margin-bottom: 7px;
 }
 /* footer section end  */
+
+/* @keyframes spinScale{
+    0%{
+        transform: rotate(0deg) scale(1);
+    }
+    33%{
+        ransform: rotate(120deg) scale(1);
+    }
+    66%{
+        transform: rotate(240deg) scale(1);
+    }
+    100%{
+        transform: rotate(360deg) scale(1);
+    }
+} */
+
+@keyframes slideUpReveal {
+    from {
+        opacity: .01;
+        transform: translateY(40px) scale(0.5);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+.service .top h4,
+.service .dev,
+.service .card,
+.footer_right,
+.footer_left{
+    animation: slideUpReveal linear both;
+    animation-timeline: view();
+    animation-range: entry 10% cover 35%;
+}
+
+
+
