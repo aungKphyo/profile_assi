@@ -345,6 +345,18 @@
     background-image: linear-gradient(to top left, rgb(15, 32, 75), rgb(128, 183, 171));
 
 }
+.login .login_singup{
+    color: rgb(54, 56, 57);
+    margin-top: 15px;
+    font-weight: 300;
+}
+.login .login_singup a{
+    margin-left: 10px;
+    color: rgb(54, 56, 57);
+}
+.login .login_singup a:hover{
+    color: rgb(80, 226, 226);
+}
 /* login section end  */
 
 
