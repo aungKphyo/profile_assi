@@ -23,7 +23,7 @@
                 <a href="">Contact Us</a>
             </div>
             <div class="singin">
-                <button>Sing In / Sing Up</button>
+                <button id="singin" onclick="singin()">Sing In / Sing Up</button>
             </div>
         </div>
         <!-- nav section end -->
@@ -53,7 +53,7 @@
         <h4>WireFrame</h4>
         <h4>Web Design</h4>
         <h4>Dashboard</h4>
-        <h4>Login</h4>
+        <h4 onclick="singin()">Login</h4>
     </div>
     <!-- nav2 section start -->
     <!-- service section start -->
@@ -113,5 +113,10 @@
     <!-- footer section end  -->
     <div style="background-color: black; width: 100%; height: 40px;"></div>
 
+    <script>
+        function singin(){
+            window.location.href = "login.html";
+        }
+    </script>
 </body>
 </html>

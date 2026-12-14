@@ -4,7 +4,6 @@
     margin: 0;
     padding: 0;
     font-family: "Montserrat", sans-serif;
-
 }
 /* nav section start */
 .nav{
@@ -215,7 +214,6 @@
     /* overflow: visible; */
 
 }
-
 .footer_left img {
     width: 90%;
     height: auto;
@@ -254,21 +252,6 @@
 }
 /* footer section end  */
 
-/* @keyframes spinScale{
-    0%{
-        transform: rotate(0deg) scale(1);
-    }
-    33%{
-        ransform: rotate(120deg) scale(1);
-    }
-    66%{
-        transform: rotate(240deg) scale(1);
-    }
-    100%{
-        transform: rotate(360deg) scale(1);
-    }
-} */
-
 @keyframes slideUpReveal {
     from {
         opacity: .01;
@@ -289,6 +272,80 @@
     animation-timeline: view();
     animation-range: entry 10% cover 35%;
 }
+
+/* login section start  */
+.login{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: linear-gradient(to bottom right, rgb(15, 32, 75), rgb(128, 183, 171));;
+}
+.login .login_card{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 20px;
+    padding: 50px;
+    background-image: linear-gradient(to top left, rgb(15, 32, 75, .5), rgb(128, 183, 171, .5));
+    box-shadow: 10px 10px 100px rgb(61, 101, 141);
+    height: auto;
+}
+.login .img{
+    width: 100px;
+    height: 100px;
+    margin-bottom: 15px;
+}
+.login .img img{
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    box-shadow: 2px 2px 100px rgb(99, 136, 44);
+}
+.login .login_form .input{
+    border: none;
+    outline: none;
+    background: none;
+    border-bottom: 1px solid white;
+    color: white;
+    padding: 10px;
+    width: 90%;
+}
+.login .action_form{
+    margin: 30px 0px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+.action_form label{
+    font-size: 12px;
+    margin-right: 50px;
+    color: white;
+}
+.action_form button{
+    border: none;
+    outline: none;
+    background: none;
+    font-size: 12px;
+    color: white;
+}
+.btn_login{
+    width: 100%;
+    border: none;
+    color: white;
+    background-image: linear-gradient(to bottom right, rgb(15, 32, 75), rgb(128, 183, 171));
+    padding: 10px;
+    border-radius: 10px;
+    transition: .3s;
+}
+.btn_login:hover{
+    transform: scale(1.1);
+    box-shadow: 2px 2px 20px rgb(29, 48, 96);
+    background-image: linear-gradient(to top left, rgb(15, 32, 75), rgb(128, 183, 171));
+
+}
+/* login section end  */
 
 
 
